@@ -49,7 +49,6 @@ Get the extension from your browser's official extension store:
 
 ![Youtube Blur Bad Thumbnail Screenshot](https://raw.githubusercontent.com/BayHatter/YouTube-Blur-Bad-Thumbnails/main/Screenshot_1.png)
 ![Youtube Blur Bad Thumbnail Screenshot](https://raw.githubusercontent.com/BayHatter/YouTube-Blur-Bad-Thumbnails/main/Screenshot_2.png)
-![Youtube Blur Bad Thumbnail Screenshot](https://raw.githubusercontent.com/BayHatter/YouTube-Blur-Bad-Thumbnails/main/Screenshot_3.png)
 
 ## Get the Source Code
 
